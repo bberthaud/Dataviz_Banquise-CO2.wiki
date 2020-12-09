@@ -1,26 +1,74 @@
-Ce document a pour objectif de :
+# Banquise & CO2
 
-* Finaliser le cadrage du projet (sujet, disponibilité des données, approche, etc.)
-* Identifier les travaux important liés au projet
-* Proposer les premières pistes de conception
-* Valider vos choix techniques
+## Contexte et problématique
 
-Structure attendue du document de cadrage
-Quel est le problème abordé / à quel besoin répondez vous ?
-Expliquer en un paragraphe le problème que vous abordez, et le besoin auquel vous souhaitez répondre.
+L'augmentation des émissions des gaz à effet de serre est une problématique contemporaine d'enjeu planétaire. La prise de conscience sur ce sujet est de plus en plus forte dans nos sociétés occidentales mais elle manque parfois de contexte. Plus précisément nous nous intéressons à l'impact des émissions de C02 sur la superficie des banquises (Arctique et Antarctique).
 
-À qui s’adresse la visualisation, quelles tâches seront effectuées au travers de votre projet ?
-Clarifier le public principal de votre projet. Lister 3 tâches que votre projet permettra d’effectuer. Par ex. : “identifier l'application qui consomme le plus de données sur mon smartphone”. Expliquer pourquoi ces tâches vous semblent les plus importantes.
+A l'aide d'un storytelling, on veut répondre à la problématique suivante : Comment ont évolué la superficie des banquises et le taux d'émissions de CO2 conjointement ? L’objectif est de mettre en évidence la corrélation entre l’évolution du taux d’émissions de CO2 avec celle de la superficie des banquise.
 
-Sources de données choisies
-Lister les sources de données identifiées, pour chacune identifier leur intérêt principal et leurs limites potentielles. Clarifier si vous souhaitez en fusionner plusieurs ou pensez privilégier une en particulier. En cas de surprise/problème imprévu lié aux données, quel est votre plan de secours ?
 
-Travaux important liés au projet
-Lister 3 projets liés au votre, par exemple : des projets avec des jeux de données similaires, des projets proposant des techniques de visualisation que vous trouvez intéressantes, des articles scientifiques présentant une technique ou une description du problème qui vous sera utile... Pour chaque travail, expliquer en quoi il vous semble intéressant par rapport à votre projet, et en quoi il pourrait être amélioré.
+## Public visé et portée
 
-Organisation
-Quels moyens de communications avez vous mis en place (email, tracking github, slack...) ?
-Quelles sessions de travail avez vous prévu hors du cours d’ici à la soutenance de janvier ?
-Quels rôles avez vous identifiés au sein du groupe (design, développement D3, pré-traitement des données, suivi, etc.) ? Ces rôles ne sont pas exclusifs, et il est attendu que tout le monde contribue à la conception et au code des visualisations. Nous utilisons les fonctions de suivi de projet de github pour évaluer en partie la contribution de chacun au projet.
-Scan des esquisses finales
-Si votre projet a évolué depuis, en créer de nouvelles.
+Le but de cette dataviz est de faire prendre conscience de la situation au public. Le public visé concerne donc tout le monde.
+
+Les différentes applications de notre dataviz sont :
+
+* Identification des événements responsables de la hausse des émissions de CO2, si il y a des périodes où la hausse est +/- importante (de même pour la fonte de la banquise) et identification des causes
+* Représentation de plusieurs courbes sur un même graphique pour faciliter la compréhension
+* Format storytelling ⇒ Sensibilisation et vulgarisation des problématiques
+
+
+## Etat de l'art
+
+Nous ne sommes évidemment pas les seuls à vouloir faire une dataviz sur cette problématique. C'est pourquoi nous avons commencé notre projet par un état de l'art de différentes réalisations sur le même sujet ou le même format.
+
+https://www.bloomberg.com/graphics/2015-whats-warming-the-world/
+Ce storytelling montre quels facteurs sont réellement responsables du réchauffement climatique, ou plutôt ceux qui ne sont pas responsables de celui-ci. A chaque “scroll”, on peut observer une non-corrélation. Par exemple en premier lieu : la courbe de l’orbite de la Terre comparée aux températures globales observées: On voit qu’il n’y a pas de corrélation. Cela est répété sous la forme d’un storytelling. Nous voulons baser notre projet sur du storytelling, c’est pourquoi nous allons nous inspirer de cette visualisation.
+
+https://climate.nasa.gov/interactives/global-ice-viewer/#/3/7
+La visualisation montre des images satellite de la banquise superposées à une série temporelle qui représente la superficie minimale de la banquise chaque année. Il y a peu d’informations, mais celles-ci vont directement à l’essentiel. L’intérêt est de choquer le public et de montrer que la superficie diminue sans en donner les causes. Le format de cette visualisation est une vidéo: Nous ne souhaitons pas choisir ce format mais celle-ci n’en est pas moins intéressante. 
+ 
+https://www.climate.gov/maps-data#global-climate-dashboard
+Visualisation de type graphe permettant une analyse temporelle des données, ainsi que la possibilité de visionner plusieurs données simultanément (jusqu’à 3). Ce choix permet à l’utilisateur de sélectionner lui-même les variables à analyser. L’avantage ici est qu’il y a énormément de choix pour l’utilisateur. Le fait d’afficher du texte explicatif à côté des graphiques est pertinent, notamment en ce qui concerne notre sujet. Inconvénients: On ne peut pas savoir ce qu’on observe d’un coup d'œil. On s’y perd rapidement.
+
+
+## Sources de données
+
+Ensuite viens la collecte des données pour alimenter la dataviz.
+
+Les premières données que nous avons trouvées sur le sujet sont fournies par la NASA :
+https://climate.nasa.gov/vital-signs/sea-level/
+
+Les données de la NASA porte sur l’évolution des grandeurs suivantes :
+ 
+* émissions de C02 mesurées à l’Observatoire de Mauna Loa, Hawaii entre 2005 et aujourd’hui
+* température moyenne en surface (relative à la moyenne de celles de 1951-1980) entre 1880 et aujourd’hui
+* superficie de l'Arctique entre 1979 et aujourd’hui
+* masse banquise pour l’Antarctique et le Groenland entre 2002 et aujourd’hui
+* niveau de la mer observé depuis satellite entre 1993 et aujourd’hui
+
+Pour compléter les données sur les émissions de CO2 nous avons récupéré les données suivantes :
+https://www.esrl.noaa.gov/gmd/ccgg/trends/global.html
+
+Elles portent sur les émissions de C02 mesurées à la surface de la mer entre 1958 et aujourd’hui.
+
+
+## Organisation
+
+Nous avons un salon discord pour échanger sur le projet. Chaque membre a un compte GitHub, ce qui permet de travailler indépendamment sur le projet.
+ 
+Pour structurer l'avancée du projet, les rôles ont été définis de la manière suivante :
+chef de projet : Baptiste
+responsable data : Edgar
+responsable design : Philippe 
+responsable développement : Nathan
+
+L'idée de chaque rôle est de superviser la tâche et de s'assurer du bon déroulé de sa partie. Chaque membre sera impliquée dans l'ensemble des tâches.
+Le chef de projet s'occupe du suivi global du projet tandis que les responsables techniques s'assurent de la réalisation de leur partie.
+
+Nous avons planifié une réunion d’avancement pendant les vacances de Noël afin que chaque responsable présente clairement les différentes étapes de sa partie et intègre les autres membres dans sa réalisation. Cette réunion va permettre de définir les différents échelons de la réalisation technique. Après cette réunion nous pourrons travailler indépendamment en sous-groupe. Nous referons un point d'avancement à la rentrée en Janvier.
+
+
+## Esquisses
+
+Pour avoir une idée du rendu final, allez voir nos esquisses dans le dossier `esquisses`.
