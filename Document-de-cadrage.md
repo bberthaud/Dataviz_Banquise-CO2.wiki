@@ -4,7 +4,7 @@
 
 L'augmentation des émissions des gaz à effet de serre est une problématique contemporaine d'enjeu planétaire. La prise de conscience sur ce sujet est de plus en plus forte dans nos sociétés occidentales mais elle manque parfois de contexte. Plus précisément nous nous intéressons à l'impact des émissions de C02 sur la superficie des banquises (Arctique et Antarctique).
 
-A l'aide d'un storytelling, on veut répondre à la problématique suivante : Comment ont évolué la superficie des banquises et le taux d'émission de CO2 conjointement ? L’objectif est de mettre en évidence la corrélation entre l’évolution du taux d’émission de CO2 avec celle de la superficie des banquises.
+A l'aide d'un storytelling, on veut répondre à la problématique suivante : Comment ont évolué la superficie des banquises et le taux d'émission de CO2 conjointement ces dernières décennies? L’objectif est de mettre en évidence la corrélation entre l’évolution du taux d’émission de CO2 avec celle de la superficie des banquises.
 
 
 ## Public visé et portée
