@@ -2,9 +2,9 @@
 
 ## Contexte et problématique
 
-L'augmentation des émissions des gaz à effet de serre est une problématique contemporaine d'enjeu planétaire. La prise de conscience sur ce sujet est de plus en plus forte dans nos sociétés occidentales mais elle manque parfois de contexte. Plus précisément nous nous intéressons à l'impact des émissions de C02 sur la superficie des banquises (Arctique et Antarctique).
+L'augmentation des émissions des gaz à effet de serre est une problématique contemporaine d'enjeu planétaire. La prise de conscience sur ce sujet est de plus en plus forte dans nos sociétés occidentales : nous sommes bombardés de chiffres mais ces derniers manquent parfois de contexte. Le storytelling nous semble être le meilleur format pour y répondre.
 
-A l'aide d'un storytelling, on veut répondre à la problématique suivante : Comment ont évolué la superficie des banquises et le taux d'émission de CO2 conjointement ces dernières décennies? L’objectif est de mettre en évidence la corrélation entre l’évolution du taux d’émission de CO2 avec celle de la superficie des banquises.
+Plus précisément nous nous intéressons à l'impact des émissions de C02 sur la superficie des banquises (Arctique et Antarctique). On veut répondre à la problématique suivante : Comment ont évolué la superficie des banquises et le taux d'émission de CO2 conjointement ces dernières décennies ? L’objectif est de mettre en évidence la corrélation entre l’évolution du taux d’émission de CO2 avec celle de la superficie des banquises.
 
 
 ## Public visé et portée
@@ -74,4 +74,4 @@ Nous avons planifié une réunion de démarrage pendant les vacances de Noël af
 
 ## Esquisses
 
-Pour avoir une idée du rendu final, allez voir nos esquisses dans le dossier `esquisses`.
+Pour avoir une idée du rendu final, allez voir nos esquisses dans le dossier `Esquisses` [ici](https://github.com/bberthaud/Dataviz/tree/main/Esquisses).
