@@ -4,7 +4,7 @@
 
 L'augmentation des émissions des gaz à effet de serre est une problématique contemporaine d'enjeu planétaire. La prise de conscience sur ce sujet est de plus en plus forte dans nos sociétés occidentales : nous sommes bombardés de chiffres mais ces derniers manquent parfois de contexte. Le storytelling nous semble être le meilleur format pour y répondre.
 
-Plus précisément nous nous intéressons à l'impact des émissions de C02 sur la superficie des banquises (Arctique et Antarctique). On veut répondre à la problématique suivante : Comment ont évolué la superficie des banquises et le taux d'émission de CO2 conjointement ces dernières décennies ? L’objectif est de mettre en évidence la corrélation entre l’évolution du taux d’émission de CO2 avec celle de la superficie des banquises.
+Plus précisément nous nous intéressons à l'impact des émissions de CO2 sur la superficie des banquises (Arctique et Antarctique). On veut répondre à la problématique suivante : Comment ont évolué la superficie des banquises et le taux d'émission de CO2 conjointement ces dernières décennies ? L’objectif est de mettre en évidence la corrélation entre l’évolution du taux d’émission de CO2 avec celle de la superficie des banquises.
 
 
 ## Public visé et portée
@@ -44,7 +44,7 @@ https://climate.nasa.gov/vital-signs/sea-level/
 
 Les données de la NASA portent sur l’évolution des grandeurs suivantes :
  
-* émissions de C02 mesurées à l’Observatoire de Mauna Loa, Hawaii entre 2005 et aujourd’hui
+* émissions de CO2 mesurées à l’Observatoire de Mauna Loa, Hawaii entre 2005 et aujourd’hui
 * température moyenne en surface (relative à la moyenne de celles de 1951-1980) entre 1880 et aujourd’hui
 * superficie de l'Arctique entre 1979 et aujourd’hui
 * masse banquise pour l’Antarctique et le Groenland entre 2002 et aujourd’hui
@@ -53,7 +53,7 @@ Les données de la NASA portent sur l’évolution des grandeurs suivantes :
 Pour compléter les données sur les émissions de CO2 nous avons récupéré les données suivantes :
 https://www.esrl.noaa.gov/gmd/ccgg/trends/global.html
 
-Elles portent sur les émissions de C02 mesurées à la surface de la mer entre 1958 et aujourd’hui.
+Elles portent sur les émissions de CO2 mesurées à la surface de la mer entre 1958 et aujourd’hui.
 
 
 ## Organisation
@@ -74,4 +74,4 @@ Nous avons planifié une réunion de démarrage pendant les vacances de Noël af
 
 ## Esquisses
 
-Pour avoir une idée du rendu final, allez voir nos esquisses dans le dossier `Esquisses` [ici](https://github.com/bberthaud/Dataviz/tree/main/Esquisses).
+Pour avoir une idée du rendu final, allez voir nos esquisses dans le dossier `Esquisses` [ici](https://github.com/bberthaud/Dataviz_Banquise-CO2/tree/main/Esquisses).
