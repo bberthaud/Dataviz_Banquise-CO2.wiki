@@ -22,7 +22,7 @@ Voici néanmoins le début du scroller que nous aurions aimé développer : [scr
 
 ## Storytelling
 
-Nous nous sommes recentrés sur un storytelling plus classique.
+Nous nous sommes recentrés sur un storytelling plus classique. L'idée est qu'au lieu de scroller, l'utilisateur va simplement cliquer sur des boutons pour passer à une autre visualisation.
 
 
 ### Structure
