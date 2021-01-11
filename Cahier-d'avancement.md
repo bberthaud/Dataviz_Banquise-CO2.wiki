@@ -30,11 +30,12 @@ Nous nous sommes recentrés sur un storytelling plus classique.
 La page web est organisée en onglets accessibles par une barre de menu horizontale.
 
 Les différents onglets sont : 
-* home
-* graphe CO2
-* graphe SEA
-* conclusion
-* références
+* Accueil 
+* Émissions de CO2
+* Superficie de la banquise
+* Niveau de la mer
+* Fin
+* Références
 
 Pour aider le spectateur à se représenter les variables étudiées, nous avons mis un dégradé avec une couleur cohérente avec la variable : gris pour la pollution, bleu pour la mer/océan.
 
@@ -42,3 +43,4 @@ Pour aider le spectateur à se représenter les variables étudiées, nous avons
 ### Prévisions
 
 Pour rendre les résultats des graphiques exploitables dans le temps, nous avons réalisé des prévisions ce qui permet ainsi d'alerter sur le risque à venir. Les prévisions on été faites sur R à l'aide d'un modèle ARIMA.
+Les prévisions sont directement intégrées dans les différents graphiques.
