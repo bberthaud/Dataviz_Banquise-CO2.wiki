@@ -39,7 +39,7 @@ Les différents onglets sont :
 
 Pour aider le spectateur à se représenter les variables étudiées, nous avons mis un dégradé avec une couleur cohérente avec la variable : gris pour la pollution, bleu pour la mer/océan.
 
-
+Chaque graphique est accompagné d'un texte pour aider la compréhension des différentes visualisations. Les textes ont aussi pour but d'apporter une narration et une histoire lorsque l'on passe d'une viz à une autre.
 ### Prévisions
 
 Pour rendre les résultats des graphiques exploitables dans le temps, nous avons réalisé des prévisions ce qui permet ainsi d'alerter sur le risque à venir. Les prévisions on été faites sur R à l'aide d'un modèle ARIMA.
