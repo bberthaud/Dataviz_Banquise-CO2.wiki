@@ -4,7 +4,7 @@ Ce cahier d'avancement a pour but de présenter le déroulé de la réalisation 
 
 ## Graphiques de base
 
-La première étape est de tracer les évolutions temporelles des émissions de CO2 et du niveau de la mer : (lien).
+La première étape est de tracer les évolutions temporelles des émissions de CO2 et du niveau de la mer.
 
 Il existe déjà des pages web qui présentent ces graphiques. Cependant soit ces pages ne possèdent pas de graphiques dynamiques interactifs qui rendent leur présentation attractive soit il manque de contextualisation pour sensibiliser l’internaute. C’est pourquoi nous avons intégré ces 2 aspects dans notre visualisation sous la forme de storytelling.
 
@@ -26,6 +26,8 @@ Nous nous sommes recentrés sur un storytelling plus classique. L'idée est qu'a
 
 
 ### Structure
+
+Nous avons repensé les esquisses : [esquisses](https://github.com/bberthaud/Dataviz_Banquise-CO2/tree/main/Esquisses_v3).
 
 La page web est organisée en onglets accessibles par une barre de menu horizontale.
 
